@@ -205,6 +205,11 @@
       "health": "http://localhost:8504/api/health"
     },
     {
+      "port": 8505,
+      "name": "pm2-remote",
+      "health": "tcp"
+    },
+    {
       "port": 9009,
       "name": "mimir",
       "health": "http://localhost:9009/ready"
