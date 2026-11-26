@@ -175,6 +175,11 @@
       "health": "http://localhost:8328/healthz"
     },
     {
+      "port": 8329,
+      "name": "bizshuk",
+      "health": "http://localhost:8329/health"
+    },
+    {
       "port": 8428,
       "name": "victoriametrics",
       "health": "https://localhost:8428/health",
