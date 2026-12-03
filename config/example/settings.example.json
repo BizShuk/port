@@ -215,6 +215,11 @@
       "health": "tcp"
     },
     {
+      "port": 8506,
+      "name": "seo",
+      "health": "http://localhost:8506/healthz"
+    },
+    {
       "port": 9009,
       "name": "mimir",
       "health": "http://localhost:9009/ready"
