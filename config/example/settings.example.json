@@ -180,6 +180,11 @@
       "health": "http://localhost:8329/health"
     },
     {
+      "port": 8330,
+      "name": "ads",
+      "health": "http://localhost:8330/health"
+    },
+    {
       "port": 8428,
       "name": "victoriametrics",
       "health": "https://localhost:8428/health",
