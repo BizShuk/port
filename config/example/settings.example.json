@@ -58,6 +58,16 @@
       "name": "redis-cluster"
     },
     {
+      "port": 6333,
+      "name": "qdrant",
+      "health": "http://localhost:6333/healthz"
+    },
+    {
+      "port": 6334,
+      "name": "qdrant-grpc",
+      "health": "tcp"
+    },
+    {
       "port": 6379,
       "name": "redis"
     },
