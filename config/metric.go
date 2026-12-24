@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"time"
 
-	gosdkmetric "github.com/bizshuk/gosdk/metric"
+	gosdkmetric "github.com/bizshuk/gosdk/v2/metric"
 	"go.opentelemetry.io/otel"
 	"go.opentelemetry.io/otel/attribute"
 	"go.opentelemetry.io/otel/metric"

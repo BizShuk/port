@@ -4,8 +4,8 @@ import (
 	_ "embed"
 	"fmt"
 
-	gosdkcmdconfig "github.com/bizshuk/gosdk/cmd/config"
-	"github.com/bizshuk/gosdk/config"
+	gosdkcmdconfig "github.com/bizshuk/gosdk/v2/cmd/config"
+	"github.com/bizshuk/gosdk/v2/config"
 	"github.com/spf13/viper"
 )
 

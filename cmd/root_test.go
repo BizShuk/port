@@ -3,7 +3,7 @@ package cmd
 import (
 	"testing"
 
-	gosdkcmd "github.com/bizshuk/gosdk/cmd"
+	gosdkcmd "github.com/bizshuk/gosdk/v2/cmd"
 	"github.com/spf13/cobra"
 )
 

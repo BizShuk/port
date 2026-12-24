@@ -6,7 +6,7 @@ import (
 	"strconv"
 	"strings"
 
-	gosdkcmd "github.com/bizshuk/gosdk/cmd"
+	gosdkcmd "github.com/bizshuk/gosdk/v2/cmd"
 	"github.com/bizshuk/port/svc"
 	"github.com/spf13/cobra"
 )

@@ -3,7 +3,7 @@ module github.com/bizshuk/port
 go 1.26.0
 
 require (
-	github.com/bizshuk/gosdk v1.8.5
+	github.com/bizshuk/gosdk/v2 v2.0.26
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/viper v1.21.0
 	go.opentelemetry.io/otel v1.44.0
