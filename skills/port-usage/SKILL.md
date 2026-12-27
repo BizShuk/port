@@ -72,6 +72,7 @@ host IP 前綴，不讀應用程式的 bind 設定——後者在 container 內�
 | 6 | 第三方 image 不套分段 | 沿用 well-known port；改號的成本落在每一個 client 的設定上 |
 | 7 | 只被其他容器消費的 port `不 publish` | 從 `ports:` 移到同網路的 service 名稱直連 |
 | 8 | 沒有認證的介面`永遠` internal | 沒有例外。認證不是「之後再加」的項目 |
+| 9 | `80 / 443 / 8000 / 8080` 只給 `local dev server` 預設用 | `pm2` host process 與 `production` 一律改用 `83xx` / `85xx` 登記號（well-known 反向代理如 `nginx` `:443` 例外） |
 
 ## 配置流程 (Allocation Workflow)
 
