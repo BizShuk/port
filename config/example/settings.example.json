@@ -235,6 +235,11 @@
       "health": "http://localhost:8506/healthz"
     },
     {
+      "port": 8512,
+      "name": "terms",
+      "health": "http://localhost:8512/healthz"
+    },
+    {
       "port": 9009,
       "name": "mimir",
       "health": "http://localhost:9009/ready"
